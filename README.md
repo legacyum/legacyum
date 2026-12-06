@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alessandroaltamirano"><img height="26" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alessandro%20Altamirano-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/alessandroaltamirano"><img height="44" alt="LinkedIn" src="assets/linkedin-pill.svg"></a>
 </p>
 
 ## 01 · Stack
