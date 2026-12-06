@@ -1,88 +1,78 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="284" src="https://i.pinimg.com/1200x/e3/d6/1f/e3d61f153cb602b0af6d0727e25cc516.jpg" alt="Imagen de banner del perfil" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg">
+    <img src="assets/masthead-dark.svg" alt="Alessandro Altamirano · Lima, Perú">
+  </picture>
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/alessandroaltamirano"><img height="26" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alessandro%20Altamirano-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+</p>
 
-<br clear="both">
+## 01 · Stack
 
-<h1 data-importer="text" align="center">Alessandro Altamirano</h1>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original-wordmark.svg" height="32" alt="anaconda" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" alt="java" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="javascript" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="css3" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="html5" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" height="32" alt="sqlite" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" alt="c++" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="32" alt="jupyter" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original-wordmark.svg" height="32" alt="kaggle" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="32" alt="r" />
+  <img width="12" alt="" aria-hidden="true" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" height="32" alt="pandas" />
+</p>
 
----
+## 02 · Lenguajes
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Legacyum/Legacyum/languages-output/languages.svg?locale=es&hide_title=true&layout=compact&card_width=320&langs_count=7&theme=rose_pine&hide_border=true&order=2" height="184" alt="languages graph" />
-</div>
+<p align="center">
+  <img height="184" alt="lenguajes más usados" src="https://raw.githubusercontent.com/Legacyum/Legacyum/languages-output/languages.svg?locale=es&hide_title=true&layout=compact&card_width=320&langs_count=7&theme=rose_pine&hide_border=true&order=2" />
+</p>
 
----
+## 03 · Actividad
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-</picture>
+<p align="center">
+  <img height="36" alt="grafo de actividad" src="https://raw.githubusercontent.com/Legacyum/Legacyum/activity-graph-output/activity-graph.svg?radius=9&theme=modern-lilac&area=true&order=5&hide_border=true&hide_title=true" />
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+    <img alt="grafo de contribuciones estilo bomberman" src="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+  </picture>
+</p>
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Legacyum/Legacyum/activity-graph-output/activity-graph.svg?radius=9&theme=modern-lilac&area=true&order=5&hide_border=true&hide_title=true" height="36" alt="activity-graph graph" />
-</div>
+## 04 · Galería
 
----
+<p align="center">
+  <img width="620" alt="La última cena, edición desarrollador" src="https://i.pinimg.com/1200x/e3/d6/1f/e3d61f153cb602b0af6d0727e25cc516.jpg">
+  <br>
+  <sub><i>Fig. 01 · La última cena, edición desarrollador.</i></sub>
+</p>
 
-<div data-importer="techs" align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="python logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original-wordmark.svg" height="36" alt="anaconda logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="java logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="javascript logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="css logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="html5 logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" height="36" alt="sqlite logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="cplusplus logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="36" alt="jupyter logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original-wordmark.svg" height="36" alt="kaggle logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="36" alt="r logo"  />
-  <img width="17" alt="" aria-hidden="true" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg" height="36" alt="pandas logo"  />
-</div>
-
----
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:Legacyum?theme=ai-1&padding=7&scale=1&align=top&pixelated=1&darkmode=auto" alt="Contador de visitas del perfil" />
-</div>
-
----
-
-<div data-importer="socials" align="center">
-  <a href="www.linkedin.com/in/alessandroaltamirano" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
+<p align="center">
+  <sub>Lima, Perú · MMXXVI</sub>
+  <br><br>
+  <img height="24" alt="visitas al perfil" src="https://count.getloli.com/@:Legacyum?theme=ai-1&padding=7&scale=1&align=top&pixelated=1&darkmode=auto">
+</p>
 
 <!--
-Maintenance notes:
-- The "stats" and "trophy" cards were removed because their upstream services
-  (tiny.one/readme-stats and github-profile-trophy.vercel.app) are failing
-  with rate-limit / 403 errors. The corresponding GitHub Actions workflows
-  (.github/workflows/stats.yml and .github/workflows/trophy.yml) are
-  disabled_manually to avoid noisy failed runs.
-- Layout: each section is separated by a horizontal rule ("---") for a
-  cleaner, less crowded look. The activity graph was bumped from height=20
-  to height=36 so it reads at a glance. Tech icons moved up to fill the
-  space the trophy card used to occupy.
-- To bring stats/trophy back, replace one of the `---` dividers above with
-  the <img> tag of a healthy alternative (e.g. self-hosted
-  github-readme-stats fork) and re-enable the workflow.
+Masthead: assets/masthead-dark.svg / assets/masthead-light.svg (hand-written, no external fonts).
+Generated cards come from the *-output branches via .github/workflows.
 -->
-
