@@ -1,13 +1,13 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/masthead-light.svg">
     <img src="assets/masthead-dark.svg" alt="Alessandro Altamirano · Lima, Perú">
   </picture>
-</h1>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alessandroaltamirano"><img height="26" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Alessandro%20Altamirano-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/alessandroaltamirano"><img height="44" alt="LinkedIn" src="assets/linkedin-pill.svg"></a>
 </p>
 
 ## 01 · Stack

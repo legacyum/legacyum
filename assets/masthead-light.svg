@@ -3,16 +3,45 @@
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#e3d9cf"/>
     </pattern>
-    <radialGradient id="glow" cx="78%" cy="40%" r="60%">
-      <stop offset="0" stop-color="#f6c177" stop-opacity="0.20"/>
-      <stop offset="0.55" stop-color="#907aa9" stop-opacity="0.07"/>
-      <stop offset="1" stop-color="#faf4ed" stop-opacity="0"/>
+    <radialGradient id="a1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#907aa9" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#907aa9" stop-opacity="0.12"/>
+      <stop offset="75%" stop-color="#907aa9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9ccfd8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#9ccfd8" stop-opacity="0.12"/>
+      <stop offset="75%" stop-color="#9ccfd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ebbcba" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ebbcba" stop-opacity="0.15"/>
+      <stop offset="75%" stop-color="#ebbcba" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a4" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f6c177" stop-opacity="0.3"/>
+      <stop offset="55%" stop-color="#f6c177" stop-opacity="0.1"/>
+      <stop offset="75%" stop-color="#f6c177" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
   <rect width="1200" height="340" fill="#faf4ed"/>
-  <rect width="1200" height="340" fill="url(#grid)" opacity="0.8"/>
-  <rect width="1200" height="340" fill="url(#glow)"/>
+
+  <ellipse id="aura-1" cx="980" cy="120" rx="360" ry="230" fill="url(#a1)"/>
+  <ellipse id="aura-2" cx="720" cy="280" rx="300" ry="180" fill="url(#a2)"/>
+  <ellipse id="aura-3" cx="1090" cy="270" rx="260" ry="160" fill="url(#a3)"/>
+  <ellipse id="aura-4" cx="380" cy="40" rx="280" ry="150" fill="url(#a4)"/>
+
+  <rect width="1200" height="340" fill="url(#grid)" opacity="0.55"/>
+
+  <g fill="#575279">
+    <circle id="star-1" cx="620" cy="70" r="1.6"/>
+    <circle id="star-2" cx="760" cy="230" r="1.2"/>
+    <circle id="star-3" cx="520" cy="300" r="1.4"/>
+    <circle id="star-4" cx="1120" cy="90" r="1.2"/>
+    <circle id="star-5" cx="880" cy="40" r="1.5"/>
+    <circle id="star-6" cx="240" cy="120" r="1.3"/>
+  </g>
 
   <g stroke="#d9cfc4" stroke-width="1">
     <path d="M24 24h18M24 24v18"/>
@@ -27,12 +56,13 @@
   </g>
   <line x1="64" y1="76" x2="1136" y2="76" stroke="#e4dcd3"/>
 
-  <text x="930" y="272" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="280" fill="none" stroke="#b4637a" stroke-width="1.3" opacity="0.32">A</text>
+  <text id="monogram" x="930" y="272" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="280" fill="none" stroke="#b4637a" stroke-width="1.3" opacity="0.32">A</text>
 
   <g font-family="Georgia, 'Times New Roman', serif" fill="#575279" letter-spacing="-1">
     <text x="60" y="184" font-size="94" font-style="italic">Alessandro</text>
     <text x="60" y="274" font-size="94">Altamirano</text>
   </g>
+  <rect id="caret" x="548" y="208" width="5" height="66" fill="#b4637a"/>
 
   <line x1="64" y1="300" x2="1136" y2="300" stroke="#e4dcd3"/>
 
@@ -40,4 +70,23 @@
     <text x="64" y="322">PYTHON · JAVASCRIPT · JAVA · C++ · R · PANDAS · JUPYTER · SQLITE</text>
     <text x="1136" y="322" text-anchor="end">MMXXVI</text>
   </g>
+
+  <style>
+    @keyframes drift-a { 0%, 100% { transform: translate(0px, 0px); opacity: 0.75; } 50% { transform: translate(-90px, 30px); opacity: 1; } }
+    @keyframes drift-b { 0%, 100% { transform: translate(0px, 0px); opacity: 0.65; } 50% { transform: translate(70px, -40px); opacity: 0.95; } }
+    @keyframes drift-c { 0%, 100% { transform: translate(0px, 0px); opacity: 0.8; } 50% { transform: translate(-60px, -25px); opacity: 0.55; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.9; } }
+    @keyframes blink { 0%, 45% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    #aura-1 { animation: drift-a 16s ease-in-out infinite; }
+    #aura-2 { animation: drift-b 20s ease-in-out infinite; }
+    #aura-3 { animation: drift-c 14s ease-in-out infinite; }
+    #aura-4 { animation: drift-b 24s ease-in-out infinite reverse; }
+    #star-1 { animation: twinkle 4s ease-in-out infinite; }
+    #star-2 { animation: twinkle 5.5s ease-in-out 0.8s infinite; }
+    #star-3 { animation: twinkle 6s ease-in-out 1.6s infinite; }
+    #star-4 { animation: twinkle 4.5s ease-in-out 0.4s infinite; }
+    #star-5 { animation: twinkle 7s ease-in-out 2s infinite; }
+    #star-6 { animation: twinkle 5s ease-in-out 1.2s infinite; }
+    #caret { animation: blink 1.1s steps(1) infinite; }
+  </style>
 </svg>
