@@ -47,10 +47,6 @@
 ## 03 · Actividad
 
 <p align="center">
-  <img height="36" alt="grafo de actividad" src="https://raw.githubusercontent.com/Legacyum/Legacyum/activity-graph-output/activity-graph.svg?radius=9&theme=modern-lilac&area=true&order=5&hide_border=true&hide_title=true" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Legacyum/Legacyum/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
